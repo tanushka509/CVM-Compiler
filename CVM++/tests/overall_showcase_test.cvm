@@ -1,0 +1,7 @@
+let x = 5 + 2;
+let y = x * 3;
+let z = y - 4;
+
+print x;
+print y;
+print z;

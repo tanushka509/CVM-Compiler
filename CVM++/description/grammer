@@ -1,0 +1,15 @@
+program     -> statement*
+
+statement   -> letStmt
+            | printStmt
+
+letStmt     -> "let" IDENTIFIER "=" expression
+
+printStmt   -> "print" expression
+
+expression  -> term (("+" | "-") term)*
+
+term        -> factor (("*" | "/") factor)*
+
+factor      -> NUMBER
+            | IDENTIFIER

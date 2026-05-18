@@ -1,0 +1,17 @@
+program.txt
+   ↓
+Lexer-- breaks the .txt strings as identified tokens, doesnt check syntax.
+   ↓
+Tokens-- tokens are words of programming language, so that the compiler doesnt have to deal with random characters.
+   ↓
+Parser
+   ↓
+AST
+   ↓
+Compiler
+   ↓
+Bytecode
+   ↓
+Virtual Machine
+   ↓
+Execution
