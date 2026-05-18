@@ -3,7 +3,7 @@
 
   code is currently running on overall_showcase_test.cvm test case file , we can change the test case file by changing file name  in the code 
   go to directory---
-  cd CVM++/src
+  cd E:\CVM++
   now run this command ---
   g++ src/main.cpp src/lexer.cpp src/parser.cpp src/compiler.cpp src/vm.cpp -Iinclude -o cvm
 
