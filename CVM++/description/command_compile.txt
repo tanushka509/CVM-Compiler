@@ -5,6 +5,6 @@
   go to directory---
   cd CVM++/src
   now run this command ---
-  g++ main.cpp lexer.cpp parser.cpp compiler.cpp vm.cpp -Iinclude -o cvm
+  g++ src/main.cpp src/lexer.cpp src/parser.cpp src/compiler.cpp src/vm.cpp -Iinclude -o cvm
 
 */
